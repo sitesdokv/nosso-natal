@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee8">
+  <meta name="description" content="Um presente de Natal feito com carinho.">
+  <title>Nosso Natal ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="logo" href="#inicio">♡ Nosso Natal ♡</a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#contador">Nosso tempo</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#carta">Cartinha</a>
+      <a href="#surpresa">Surpresa</a>
+    </nav>
+    <button class="music-button" id="musicToggle" type="button">♫ <span id="musicLabel">Tocar nossa música</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">UM PRESENTE DE NATAL, FEITO POR MIM</p>
+        <h1>Feliz Natal,<br><span>Minha Princesa ♡</span></h1>
+        <p>Eu queria te entregar alguma coisa diferente esse ano. Então fiz esse cantinho, só nosso.</p>
+        <a class="button" href="#contador">vem ver ↓</a>
+        <div class="hand-note">feito especialmente pra você <span>♡</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"><img src="imagens/foto1.jpg" alt="Uma foto nossa" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="image-placeholder" hidden> ♡</div></div>
+        <span class="sticker sticker-one">merry<br>christmas!</span>
+        <span class="sticker sticker-two">♡</span>
+        <span class="hero-snow">❄</span>
+      </div>
+    </section>
+
+    <section class="counter section" id="contador">
+      <p class="eyebrow">DESDE 09 DE ABRIL DE 2026</p>
+      <h2>Quanto tempo a gente já tem? ♡</h2>
+      <p class="section-sub">E ainda tem tanta coisa pra viver juntinhos.</p>
+      <div class="counter-grid">
+        <div><strong id="years">0</strong><span>anos</span></div>
+        <div><strong id="months">0</strong><span>meses</span></div>
+        <div><strong id="days">0</strong><span>dias</span></div>
+        <div><strong id="hours">00</strong><span>horas</span></div>
+        <div><strong id="minutes">00</strong><span>minutos</span></div>
+        <div><strong id="seconds">00</strong><span>segundos</span></div>
+      </div>
+      <p class="counter-caption">cada segundo com você vale a pena ♡</p>
+    </section>
+
+    <section class="story section" id="historia">
+      <p class="eyebrow">UM POUQUINHO DA GENTE</p>
+      <h2>Nossa história ♡</h2>
+      <p class="section-sub">Quatro espacinho pra guardar alguns dos meus momentos favoritos.</p>
+      <div class="gallery">
+        <figure class="polaroid tilt-left">
+          <img src="imagens/foto2.jpg" alt="Foto 1" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="image-placeholder" hidden>FOTO 1<br>nossa lembrança</div>
+          <figcaption>um dia especial ♡</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="imagens/foto3.jpg" alt="Foto 2" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="image-placeholder" hidden>FOTO 2<br>um sorriso seu</div>
+          <figcaption>seu sorriso ♡</figcaption>
+        </figure>
+        <figure class="polaroid tilt-left">
+          <img src="imagens/foto4.jpg" alt="Foto 3" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="image-placeholder" hidden>FOTO 3<br>um momento nosso</div>
+          <figcaption>nós dois ♡</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="imagens/foto5.jpg" alt="Foto 4" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="image-placeholder" hidden>FOTO 4<br>mais uma memória</div>
+          <figcaption>e muitos que virão ♡</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="carta">
+      <div class="envelope" aria-hidden="true"><span>♡</span><small>para minha princesa</small></div>
+      <div class="letter-copy">
+        <p class="eyebrow">ABRE QUANDO QUISER</p>
+        <h2>Uma cartinha<br>pra você.</h2>
+        <p>Tem coisas que eu prefiro dizer olhando nos seus olhos, mas hoje deixei algumas delas por escrito.</p>
+        <button class="button" id="openLetter">ler minha cartinha ♡</button>
+      </div>
+    </section>
+
+    <section class="gift-section section" id="surpresa">
+      <p class="eyebrow">NÃO ACABOU AINDA...</p>
+      <h2>Tem mais uma coisinha.</h2>
+      <p class="section-sub">Clica no presente. Prometo que não morde, mas se quiser eu te mordo, rs.</p>
+      <button class="gift" id="gift" aria-label="Abrir presente"><span class="bow">♡</span><span class="lid"></span><span class="box"></span><span class="ribbon"></span></button>
+      <p class="gift-result" id="giftResult" hidden>Meu presente favorito é poder viver tudo isso com você. E quero muitos outros Natais ao seu lado. ♡</p>
+      <p class="tiny-hand">ps: ainda tem muito capítulo da nossa história pela frente.</p>
+    </section>
+
+    <section class="closing section">
+      <span class="closing-heart">♡</span>
+      <p class="eyebrow">FELIZ NATAL, MINHA PRINCESA</p>
+      <h2>Que seja o primeiro<br>de muitos Natais<br><em>juntinhos.</em></h2>
+      <p>Obrigado por fazer parte dos meus dias e deixar tudo um pouquinho melhor só por estar neles.</p>
+      <div class="signature">com carinho, seu Amor ♡</div>
+    </section>
+  </main>
+
+  <footer>feito por mim, especialmente pra você ♡</footer>
+
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal-bg" id="modalBg"></div>
+    <article class="letter">
+      <button class="close" id="closeLetter" aria-label="Fechar">×</button>
+      <p class="eyebrow">MINHA PRINCESA,</p>
+      <h2>Feliz Natal. ♡</h2>
+      <!-- EDITE ESTE TEXTO: escreva aqui sua própria cartinha -->
+      <p>Esse Natal é ainda mais especial porque tenho você na minha vida. Talvez eu não consiga colocar em palavras tudo o que sinto, mas queria que esse presente te lembrasse do quanto você é importante pra mim.</p>
+      <p>Desde 9 de abril, a gente começou oficialmente a construir uma história que eu quero continuar vivendo. Obrigado pelos momentos, pelas risadas, pelo carinho e por ser você.</p>
+      <p>Que a gente tenha muitos outros dias, planos, histórias e Natais pra compartilhar. Eu te amo, minha princesa. ❤️</p>
+      <p class="letter-sign">Com amor,<br>Seu Nego ♡</p>
+    </article>
+  </div>
+
+  <!-- ÁUDIO LOCAL: o arquivo musica.m4a fica dentro da pasta do site. -->
+  <audio id="ourSong" preload="metadata" loop>
+    <source src="musica.m4a" type="audio/mp4">
+    Seu navegador não conseguiu reproduzir este áudio.
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

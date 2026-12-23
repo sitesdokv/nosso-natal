@@ -1,0 +1,127 @@
+/* NOSSO NATAL — personalize cores e textos à vontade */
+:root{--paper:#fbf2ec;--paper2:#f4e5dc;--ink:#351c1b;--red:#8e2425;--red2:#b7443d;--green:#536b54;--line:#d9bdb0;--serif:"Playfair Display",Georgia,serif;--hand:"Caveat",cursive;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;background-image:radial-gradient(#a87962 0.55px,transparent .55px);background-size:13px 13px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}.flake{position:absolute;top:-15px;color:#fff;font-size:12px;animation:fall linear infinite;text-shadow:0 1px 3px #b98d7c}
+@keyframes fall{to{transform:translate(25px,105vh) rotate(180deg)}}
+.nav{height:auto;min-height:68px;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);background:#fbf2ecef;position:sticky;top:0;z-index:8;backdrop-filter:blur(10px)}
+.logo{font:600 27px var(--hand);color:var(--red);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:20px}nav a{font-size:11px;color:var(--ink);text-decoration:none}nav a:hover{color:var(--red)}
+.music-button{border:1px solid var(--red);border-radius:30px;background:transparent;color:var(--red);padding:9px 13px;font:600 11px var(--sans);cursor:pointer;white-space:nowrap}
+.hero{max-width:1120px;min-height:570px;margin:auto;padding:85px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;position:relative}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--red);text-transform:uppercase}
+h1,h2{font-family:var(--hand);font-weight:600;line-height:.98}
+h1{font-size:clamp(56px,8vw,92px);color:var(--red);margin:22px 0}
+h1 span{color:var(--ink)}
+.hero-copy>p:not(.eyebrow),.letter-copy>p:not(.eyebrow),.closing>p:not(.eyebrow){max-width:440px;font-size:14px;line-height:1.9;color:#725a50}
+.button{display:inline-block;margin-top:25px;border:0;border-radius:30px;background:var(--red);color:white;padding:13px 23px;font:600 12px var(--sans);text-decoration:none;cursor:pointer;transition:.2s}
+.button:hover{background:var(--red2);transform:translateY(-2px)}
+.hand-note,.tiny-hand{font:22px var(--hand);color:var(--green);margin-top:22px}
+.hero-art{height:350px;position:relative;display:grid;place-items:center;background:linear-gradient(145deg,#e9d1c4,#f7e9df);border-radius:48% 48% 18px 18px;transform:rotate(1deg);border:1px solid #e1c8b9}
+.hero-photo{width:65%;height:75%;background:#fff;padding:10px 10px 35px;box-shadow:0 12px 30px #714b3a24;transform:rotate(-5deg)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.image-placeholder{width:100%;height:100%;min-height:150px;background:repeating-linear-gradient(135deg,#ead8cc,#ead8cc 10px,#f3e7df 10px,#f3e7df 20px);display:grid;place-content:center;text-align:center;color:#926d5c;font:22px var(--hand)}
+.sticker{position:absolute;background:#fff8f2;color:var(--red);box-shadow:0 5px 14px #633c3022;font:24px var(--hand);padding:12px;transform:rotate(9deg)}
+.sticker-one{right:0;top:25px}.sticker-two{left:8px;bottom:35px;font-size:38px}.hero-snow{position:absolute;right:22%;top:10px;color:#fff;font-size:34px}
+.section{padding:85px 7%;text-align:center}
+.counter{background:#f3e3da;border-block:1px solid var(--line)}
+h2{font-size:clamp(38px,5vw,56px);color:var(--red);margin:15px 0}
+.section-sub{font-size:13px;color:#80675c;line-height:1.8}
+.counter-grid{max-width:850px;margin:35px auto 0;display:grid;grid-template-columns:repeat(6,1fr);border:1px solid #d2afa0;border-radius:18px;background:#fff9f4;padding:22px 10px;box-shadow:0 8px 25px #81534312}
+.counter-grid div{border-right:1px solid #d8b9ab}.counter-grid div:last-child{border:0}
+.counter-grid strong{display:block;font:42px var(--serif);color:var(--red)}
+.counter-grid span{font-size:11px;color:#70584f}
+.counter-caption{font:23px var(--hand);color:var(--green);margin-top:20px}
+.story{max-width:1100px;margin:auto}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:45px auto 0;max-width:950px}
+.polaroid{background:#fffdf9;padding:10px 10px 14px;box-shadow:0 7px 20px #5b34251a;border:1px solid #eadbd2}
+.polaroid img{display:block;width:100%;height:185px;object-fit:cover}
+.polaroid .image-placeholder{height:185px;font-size:18px}
+.polaroid figcaption{font:22px var(--hand);color:var(--red);padding-top:9px}
+.tilt-left{transform:rotate(-3deg)}.tilt-right{transform:rotate(2.5deg);margin-top:15px}
+.letter-section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;text-align:left;background:#f1e0d6}
+.envelope{height:230px;max-width:400px;width:100%;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#e2bda9,#f1d9c9);border:1px solid #c99f8c;box-shadow:0 12px 30px #79503d20;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);position:relative}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#c99e89 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#c99e89 50%,transparent 50.5%)}
+.envelope span{z-index:1;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:white;font-size:30px;box-shadow:0 3px 9px #57201c55}
+.envelope small{z-index:1;font:22px var(--hand);margin-top:12px;color:#633c32}
+.letter-copy h2{font-size:55px}
+.gift-section{background:#fbf2ec}
+.gift{width:150px;height:140px;display:block;margin:40px auto 10px;position:relative;border:0;background:transparent;cursor:pointer;transition:.3s}
+.gift:hover{transform:translateY(-7px) rotate(-3deg)}
+.gift .box{position:absolute;bottom:0;left:12px;width:126px;height:90px;background:linear-gradient(90deg,#8d2425,#b53d3a,#8d2425);border-radius:5px;box-shadow:0 12px 18px #592b2426}
+.gift .lid{position:absolute;top:35px;left:3px;width:144px;height:24px;background:#bd5147;border-radius:4px;z-index:2;transition:.5s}
+.gift .ribbon{position:absolute;z-index:3;bottom:0;left:67px;height:90px;width:17px;background:#e6bd83}
+.gift .bow{position:absolute;z-index:4;top:0;left:55px;color:#f0c58d;font:42px var(--hand)}
+.gift.open .lid{transform:translate(30px,-35px) rotate(22deg)}
+.gift-result{max-width:500px;margin:25px auto 0;color:var(--red);font:26px var(--hand);animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.closing{background:#f1e0d6;border-top:1px solid var(--line);padding-bottom:100px}
+.closing-heart{font-size:48px;color:var(--red)}
+.closing h2 em{color:var(--green);font-style:normal}
+.closing>p:not(.eyebrow){margin:20px auto}
+.signature{font:30px var(--hand);color:var(--red);margin-top:28px}
+footer{text-align:center;padding:22px;background:var(--red);color:#fff0e9;font:19px var(--hand)}
+.modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;opacity:0;visibility:hidden;transition:.25s}
+.modal.show{opacity:1;visibility:visible}.modal-bg{position:absolute;inset:0;background:#281513b8;backdrop-filter:blur(5px)}
+.letter{position:relative;max-width:520px;width:100%;max-height:85vh;overflow:auto;background:#fff8f1;padding:42px clamp(24px,6vw,50px);box-shadow:0 20px 60px #1f100f55;transform:translateY(15px);transition:.3s}
+.modal.show .letter{transform:none}.letter h2{font-size:45px}.letter p:not(.eyebrow){font:16px/1.85 var(--serif);margin-top:17px;color:#5b4038}.letter .letter-sign{font:23px var(--hand)!important;color:var(--red)!important}
+.close{position:absolute;right:15px;top:8px;border:0;background:none;font-size:30px;color:var(--red);cursor:pointer}
+.audio-area{position:fixed;left:-10000px;bottom:0;width:1px;height:1px;overflow:hidden}
+@media(max-width:760px){.nav{flex-wrap:wrap;justify-content:center;padding:10px 4%;gap:8px}.logo{width:100%;text-align:center;font-size:25px}nav{order:3;width:100%;justify-content:center;gap:13px;flex-wrap:wrap}nav a{font-size:10px}.music-button{position:absolute;right:12px;top:12px;font-size:0;padding:8px 11px}.music-button span{font-size:10px}
+.hero{grid-template-columns:1fr;padding:65px 8% 55px;gap:35px;text-align:center}.hero-copy>p:not(.eyebrow){margin:auto}.hero-art{height:280px;width:min(100%,390px);margin:auto}.hand-note{font-size:20px}
+.section{padding:65px 6%}.counter-grid{grid-template-columns:repeat(3,1fr);gap:15px 0;padding:18px 5px}.counter-grid div:nth-child(3){border-right:0}.counter-grid div:nth-child(4){border-top:1px solid #d8b9ab;padding-top:14px}.counter-grid div:nth-child(5){border-top:1px solid #d8b9ab;padding-top:14px}.counter-grid div:nth-child(6){border-top:1px solid #d8b9ab;border-right:0;padding-top:14px}.counter-grid strong{font-size:35px}
+.gallery{grid-template-columns:repeat(2,1fr);gap:15px}.polaroid img,.polaroid .image-placeholder{height:150px}.tilt-right{margin-top:8px}
+.letter-section{grid-template-columns:1fr;gap:30px;text-align:center}.envelope{height:190px;width:90%}.letter-copy h2{font-size:48px}
+}
+@media(max-width:380px){nav{gap:9px}nav a{font-size:9px}.gallery{gap:10px}.polaroid{padding:7px 7px 11px}.polaroid img,.polaroid .image-placeholder{height:125px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* CORREÇÃO DOS ESPAÇOS SOBRANDO NAS FOTOS */
+
+/* Esconde corretamente os espaços reservados */
+.image-placeholder[hidden] {
+  display: none !important;
+}
+
+/* Impede que a foto da capa ultrapasse a moldura */
+.hero-photo {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Mantém as fotos da galeria dentro das molduras */
+.polaroid {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  height: 185px;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 760px) {
+  .polaroid img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 380px) {
+  .polaroid img {
+    height: 125px;
+  }
+}
